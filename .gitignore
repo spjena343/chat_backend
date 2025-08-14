@@ -19,7 +19,6 @@ env/
 *.xlsx
 *.parquet
 *.feather
-*.json
 *.xml
 *.db
 *.sqlite
